@@ -2,11 +2,14 @@
 <title>Altair Privacy Policy</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head>
 <body><main><header><img src="icon.png" alt=""><a href="./">Altair</a></header>
 <h1>Privacy Policy</h1><p class="muted">Last updated 10 December 2026</p>
-<p>Altair is made by Pontus Magnusson. In short: Altair has no account, no servers of its own, no analytics and no ads. What you search for and what Altair finds stays on your Mac.</p>
+<p>Altair is made by Pontus Magnusson. In short: Altair has no account, no analytics and no ads. On the Mac, what you search for and what Altair finds stays on your Mac. The Android app uses Claude through Altair's server, as described below.</p>
 <h2>What stays on your Mac</h2>
 <p>Your searches, the companies and people Altair finds, your pipeline, notes, email drafts and the log of sent emails are stored only on your Mac, inside Altair's own storage. Passwords and API keys you enter are stored in your Mac's Keychain. We never receive any of it.</p>
 <h2>Apple Intelligence</h2>
 <p>Altair uses Apple's on-device language model to understand your request, read company websites and write emails. If you choose "Cloud", requests go to Apple's Private Cloud Compute, which Apple designed so that your data is not stored or made accessible to Apple.</p>
+<h2>Altair for Android</h2>
+<p>The Android app works like the Mac app, with these differences. Instead of Apple Intelligence it uses Claude, made by Anthropic. Your search request, text from the public company web pages Altair reads, the details of the lead you ask it to write to, and the name and offer you enter under Settings are sent over an encrypted connection to Altair's server (usenumera.se/altair-api), which passes them on to Anthropic and returns the answer. Altair's server stores none of that text. Web searches the app makes to find companies (for example "hotels in Gothenburg") go through the same server to Serper, a Google search service, which returns the results; see <a href="https://serper.dev/privacy-policy">Serper's privacy policy</a>. It only keeps a count of how much each subscription has used this month, linked to a one-way hash of your Google Play purchase token, so it can enforce the monthly limit. Anthropic does not use this data to train its models; see <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
+<p>The subscription is handled by Google Play. Altair checks with Google that your subscription is active but never sees your name or payment details. Your saved leads, notes and sent-email log stay on your phone. Emails are sent from your own email app; the Android app does not connect to your mail server and does not probe recipients' mail servers (it only looks up whether the domain accepts mail).</p>
 <h2>What Altair sends over the internet, and to whom</h2>
 <p>To do its job, Altair contacts these services directly from your Mac. Each receives only what is needed for the request:</p>
 <ul>
